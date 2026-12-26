@@ -1,0 +1,10 @@
+.DS_Store
+.env*
+*.log
+*.zip
+*.pem
+*.key
+*.crx
+node_modules/
+.vscode/
+.idea/
